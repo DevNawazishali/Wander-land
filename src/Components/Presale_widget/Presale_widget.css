@@ -1,0 +1,110 @@
+.presale_box{
+    background: #F25252;
+    /* padding: 24px; */
+    border: 8px solid white;
+    border-radius: 40px;
+    box-shadow: 6px 6px 0px 0px #000000;
+}
+
+.inner_presale_box{
+    box-shadow: 0px 0px 0px 6px #011C4038 inset;
+    border-radius: 36px;
+padding: 20px  ;
+}
+
+.pres_head {
+    font-size: 20px ;
+    color: white;
+    font-weight: 500;
+}
+
+.iner_pro{
+    background: #011C40 !important;
+    border-radius: 80px 0 0 80px;
+    content: "";
+    height: 100%;
+    position: absolute;
+    width: 50% !important;
+    left: 0;
+}
+
+.one_wond{
+    position: relative;
+}
+
+.one_wond::before{
+    position: absolute;
+    content: "";
+    width: 20%;
+    height: 3px;
+    background-color: white;
+    top: 10px ;
+    left: 0%;
+
+}
+
+.amt_size{
+    font-size: 16px;
+}
+.one_wond::after{
+    position: absolute;
+    content: "";
+    width: 20%;
+    height: 3px;
+    background-color: white;
+    top: 10px ;
+    right: 0%;
+
+}
+
+.coin_btn{
+    background: #011C40;
+    border-radius: 10px;
+    border: 3px solid white;
+    box-shadow: 3px 3px 0px 0px #000000;
+    padding: 10px 30px;
+    width: 100%;
+
+}
+
+.MaxBtn{
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.presale_input {
+    border: 3px solid white;
+    background: transparent;
+    border-radius: 10px;
+    color: white !important;
+    padding: 10px 10px 10px 30px ;
+    width: 100%;
+
+}
+
+.presale_input:focus{
+    outline: none;
+}
+.presale_input::placeholder{
+    color: white;
+}
+
+.iput_logo{
+    position: absolute;
+    /* top: 15px; */
+    left: 10px;
+}
+
+
+@media only screen and (max-width:700px){
+    .amt_size{
+        font-size: 12px ;
+    }
+    .one_wond::before{
+        display: none  !important;
+    }
+    .one_wond::after{
+        display: none !important;
+    }
+}

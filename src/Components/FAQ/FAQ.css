@@ -1,0 +1,178 @@
+.FAQ_main {
+    background: url(../Assets/FaQ_bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 80px 0;
+    /* background-attachment:fixed ; */
+    overflow: hidden;
+    width: 100% !important;
+    /* border-top: 6px solid white; */
+}
+
+.section_head_section {
+    background: #2CC0C0;
+    padding: 20px 0;
+    /* box-shadow: 6px 6px 0px 0px var(--ColorsPrimaryDark); */
+
+    box-shadow: 0px 0px 0px 6px #011C4038 inset;
+    border-top: 8px solid white;
+    transform: rotate(-2deg);
+
+    border-bottom: 8px solid white;
+
+
+}
+
+.head_main {
+    color: white;
+    font-weight: 700;
+    line-height: 72px;
+    font-size: 72px;
+    -webkit-text-stroke-width:3px;
+    -webkit-text-stroke-color: #F25252;
+    /* drop-shadow: 14px 14px 14px 14px #011C40 !important;  */
+    filter: drop-shadow(0px 6px 4px #011C40);   
+
+}
+
+
+
+
+
+/* target this according-body when you want to change acc when it is opened */
+
+.accordion-body {
+    
+
+}
+
+
+
+
+
+
+.accordion-button {
+    font-size: 24px;
+    padding: 12px 1px 12px 0 !important;
+    color: white !important;
+    /* text-shadow: 13px 13px 10px 10px #00000040 !important; */
+    text-shadow: 0 2px 4px #00000040;
+    font-weight: 700;
+    margin: 0;
+    cursor: pointer;
+}
+
+.fa_question {
+    margin-top: 5rem;
+}
+
+
+
+
+
+.accordion-header {
+    /* background-color: transparent !important    ; */
+    border: none !important;
+    /* padding: .5rem .5rem .5rem 1.5rem; */
+    padding: 0rem 0.5rem;
+
+}
+
+.accordion-item {
+    border: none !important;
+    box-shadow: none !important;
+    background: #F25252;
+
+    border: 6px solid white !important;
+    border-radius: 16px !important;
+}
+
+
+
+/* ya button ka background aur padding huti hai is ma  */
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent !important;
+    /* background-color: red !important; */
+    border: none !important;
+    /* box-shadow: none !important; */
+    /* border-radius: none !important; */
+    color: white !important;
+    text-shadow: 3px 3px 0px 0px #00000040;
+
+}
+
+
+/* ya button hai acc ka jb wo band huta tu is ki styles lyta hai wo  */
+.accordion-button {
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 16px !important;
+
+    /* padding: 1rem 2.5rem 1rem 1.5rem; */
+}
+
+
+
+
+/* blue shadow khtm krny k liya jo focus krny py ata hai  button pr  */
+
+
+.accordion-button:focus {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: none !important;
+}
+
+/* ya hai acc ka icon change krny k liya aur icon jb font-awsome ka hu  */
+
+.accordion-button::after {
+    content: "\f04b";
+    background-image: none !important;
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    color: white !important;
+}
+
+
+@media only screen and (max-width:600px) {
+    .faq_main_he h2 {
+        font-size: 32px !important;
+    }
+
+    .accordion-button {
+        font-size: 13px !important;
+    }
+
+    .faq_heading {
+        font-size: 1.75rem !important;
+        margin-top: 1rem !important;
+    }
+    .fa_question {
+        margin-top: 0;
+    }
+}
+
+
+
+
+
+.accordion-item {
+    border-radius: 16px !important;
+    box-shadow: 4px 4px 0px 0px #00000040 !important;
+
+}
+
+
+.acc_para {
+    color: white;
+    font-size: 18px;
+    background: #0000005C;
+padding: 20px ;
+border-radius: 16px;
+    font-weight: 500;
+}

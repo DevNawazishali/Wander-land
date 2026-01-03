@@ -1,0 +1,88 @@
+/* 
+
+  .visible_content{
+    opacity: 1;
+  }
+  .hidden_content{
+    opacity: 0;
+    transition: 0.5 all ease-in;
+  }
+
+  .buy_box_here:hover .hidden_content{
+    opacity: 0.60 !important    ;
+  }
+
+  .staking_content_here_inner {
+    transition: all 0.5s ease-in;
+  }
+
+
+
+  /* Hidden content will have lower opacity */
+ 
+.staking_content_here_inner.hidden_content {
+    opacity: 0.0;
+    transition: opacity 0.5s ease; /* Smooth transition effect */
+  }
+  
+  /* Visible content will have full opacity */
+  .staking_content_here_inner.visible_content {
+    opacity: 1;
+    transition: opacity 0.5s ease; /* Smooth transition effect */
+  }
+  
+  /* .buy_box_here:hover .staking_content_here_inner {
+    opacity: 0.6;
+  } */
+  .buy_box_here:hover{
+    height: 300px;
+  }
+
+  .buy_stake{
+    height: 259px !important; 
+  }
+
+  .buy_stake:hover{
+height: 256px;
+  }
+  .buy_box_here{
+    height:294px
+  } 
+
+  .buyss_phas:hover.yesal{
+    background: #FBAB33 !important;
+    opacity: 100% !important;
+  }
+  .stkaing_margin{
+    margin-top: 10rem !important;
+  }
+
+
+  @media only screen and (max-width:700px){
+    .buy_box_here{
+      height: auto !important;
+    }
+    .buy_stake{
+      height: auto !important;
+    }
+
+    
+    .level_btn{
+      left: 37%;
+    }
+  }
+  
+  .buyss_phas_stake{
+    padding:8px 25px;
+    border-radius: 16px;
+    border: 8px solid white;
+    box-shadow: 4px 4px 0px 0px #00000040;
+font-weight: 700;
+font-size: 24px;
+text-align: center;
+text-shadow: 2px 2px 4px #00000040;
+
+
+position: relative;
+color: white;
+  }

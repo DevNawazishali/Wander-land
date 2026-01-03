@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&display=swap');
+
+.atm_font{
+    font-family: "Atma", system-ui !important;
+}
+
+.nav_bg{
+    background: #FBF3DF;
+    border-bottom: 2px solid #011C40;
+    height: 60px;
+
+}
+
+.main_nav_logo{
+    width: 200px;
+}
+
+.main_nav_logo img {
+    width: 100%;
+}
+
+.nav-link{
+    color: #011C40 !important;
+    font-weight: 600;
+    font-size: 18px;
+    font-family: "Atma", system-ui !important;
+    position: relative;
+    margin: 0px 5px ;
+    
+    transition: all 1s;
+    text-decoration: underline;
+    text-decoration-color: #011C40;
+    line-height: 29px;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 2.3px
+
+}
+
+.nav-link:hover{
+    color: #F25252 !important;
+    text-underline-offset:10px;
+    text-decoration-color: #F25252;
+
+
+
+}
+.nav_icons{
+    background: #2CC0C0;
+    border-radius: 16px;
+    border: 2px solid #011C40;
+    height: 48px ;
+    width: 48px;
+}
+
+.nav_icons:hover{
+    background: transparent !important;
+    box-shadow: 3px 3px 0px 0px #000000;
+
+
+
+}
+
+.connect_wallet{
+    background: #F25252;
+    border-radius: 16px;
+    border:2px solid #011C40;
+    box-shadow: 1px 1px 0px 0px #000000;
+
+    padding: 10px 20px;
+    white-space: nowrap;
+    font-size: 18px;
+}
+
+.connect_wallet:hover{
+    background: #FBAB33;
+    box-shadow: 3px 3px 0px 0px #000000;
+
+}
+
+
+@media only screen and (max-width:700px){
+    .nav-link {
+        text-decoration: none;
+        border-bottom: 2px solid #000000;
+    }
+    .connect_wallet{
+        width: 100%;
+    }
+    .nav_bg{
+        height: auto !important;
+        
+    }
+
+    .main_nav_logo{
+        width: 150px;
+    }
+
+    .coin_btn{
+        padding: 10px 15px !important;
+    }
+
+    
+}
+
+.main_header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 4;
+}

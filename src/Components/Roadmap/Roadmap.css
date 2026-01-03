@@ -1,0 +1,242 @@
+.Roadmap {
+    background: url(../Assets/roadmap.png);
+    background-size: 100% 100%;
+    /* aspect-ratio: 4/2; */
+    background-repeat: no-repeat;
+    background-position:10% 10%;
+    position: relative;
+    padding: 80px 0;
+    /* border-top: 6px solid white; */
+    overflow: hidden;
+}
+
+.line_adjustment {
+    position: absolute;
+    top: -6% !important;
+    min-height: 1200px !important;
+
+}
+
+.phase_1{
+    position: relative;
+    top: -1.5rem;
+    left: 2rem;
+    
+}
+
+.roadmap_card {
+    background: #F25252;
+    border: 8px solid white;
+    border-radius: 16px;
+    box-shadow: 0px 0px 0px 6px #011C4038 inset;
+    transition: all 0.5s;
+
+}
+
+/* .roadmap_card:hover{
+    transform: rotate(-2deg);
+    box-shadow: 6px 6px 0px 0px #000000;
+} */
+
+
+.nrw_rod_map_card{
+    transition: all 1s;
+}
+
+.nrw_rod_map_card:hover .roadmap_card {
+    transform: rotate(-2deg);
+    box-shadow: 6px 6px 0px 0px #000000;
+
+}
+
+.nrw_rod_map_card:hover .left_img {
+   top: 12px;
+
+}
+
+.rdp_img {
+    width: 100%;
+    /* transform: rotate(-0.5deg); */
+
+}
+
+.phase_head {
+    font-size: 36px;
+    color: white;
+    font-weight: 700;
+    line-height: 30px;
+    text-shadow: 2px 2px 4px #00000040;
+
+    /* text-shadow: 0px 0px 4px 2px #00000040; */
+
+}
+
+.ss {
+    background: url(../Assets/rad_bg.png);
+    padding:  15px 10px;
+}
+
+.desktop_indo{
+    width: 530px;
+}
+
+.left_img{
+    position: relative;
+    z-index: 2;
+    width: 100px;
+    top: 10px;
+    left: -18px;
+}
+.bb_i {
+    border-bottom: 8px solid white;
+}
+
+.roadmap_content p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 30px;
+    color: white;
+}
+
+.roadmap_content {
+    padding: 20px;
+}
+
+.pahse_2{
+    position: relative;
+    top: -10rem;
+    /* left: ; */
+}
+
+.phase_2_card{
+    left: -1.8rem;
+    position: relative;
+}
+
+.phase_4_card{
+    left: -1.8rem;
+    position: relative;
+}
+.phase_3 {
+    position: relative;
+    top: -19.5rem;
+    left: 2rem;
+}
+
+.phase_4{
+    position: relative;
+    top: -31rem;
+}
+
+.phase_5{
+    top: -28.5rem;
+    position: relative;
+}
+
+.phase_5_dot{
+    position: relative;
+    left: 1.5rem;
+}
+
+
+
+
+@media screen and (max-width:700px) {
+    .phase_1,.pahse_2,.phase_3,.phase_4,.phase_5{
+        position: relative;
+        justify-content: center;
+        z-index: 2 !important;
+        top: 2rem;
+        left: 0 !important;
+        
+    }
+    .phase_2_card, .phase_4_card{
+        left: 0 ;
+    }
+    .Roadmap{
+        padding-top: 0px  !important;
+    }
+
+    .phase_head{
+        font-size: 28px;
+    }
+    .pahse_2{
+        top: 2rem;
+    }
+
+    .Roadmap{
+        max-height: auto !important;
+    }
+
+    .desktop_indo{
+        width: 100%  !important;
+    }
+
+    .line_adjustment{
+        z-index: 1;
+    }
+    
+    .roadmap_card{
+        /* height: 430px !important; */
+    }
+    .buy_box_here{
+        height: 336px !important;
+    }
+    
+}
+
+
+@media only screen and (min-width:710px) and (max-width:1025px){
+    /* .pahse_2 {
+        position: relative;
+        top: -16rem;
+    }
+    .phase_3 {
+        position: relative;
+        top: -27rem;
+    }
+    .phase_4 {
+        position: relative;
+        top: -47rem;
+    } */
+    
+    .phase_2_card{
+        left: 0;
+    }
+    .phase_4_card{
+        left: 0;
+    }
+    .phase_1,.pahse_2,.phase_3,.phase_4,.phase_5{
+        position: relative;
+        justify-content: center;
+        z-index: 2 !important;
+        top: 2rem;
+        left: 0 !important;
+        
+    }
+    
+}
+
+
+@media only screen and (min-width:1900px)
+
+{
+
+    .phase_5 {
+        top: -3.6rem !important;
+        position: relative;
+    }
+
+    .phase_3 {
+        position: relative;
+        top: -4rem !important;
+    }
+    .phase_4 {
+        position: relative;
+        top: -14rem;
+    }
+    .pahse_2 {
+        position: relative;
+        top: -1rem;
+    }
+}

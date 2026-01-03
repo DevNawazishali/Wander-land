@@ -1,0 +1,82 @@
+.PrivacyPolicy{
+    background: url(../Assets/tokenomics.png);
+    background-position: center;
+    background-size:cover;
+    padding: 60px 0;
+    margin-top:2rem ;
+}
+
+.modal-content{
+    background-color: #2CC0C0;
+    border: 8px solid #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 6px 6px 0px 0px #000000;
+    /* padding: 20px ; */
+    height: 400px;
+    overflow-y: scroll;
+}
+
+/* Scrollbar styles for WebKit browsers (Chrome, Safari) */
+.modal-content::-webkit-scrollbar {
+    width: 8px; /* Set the width of the scrollbar */
+}
+
+/* Scrollbar track */
+.modal-content::-webkit-scrollbar-track {
+    background-color: #2CC0C0; /* Same color as background */
+    border-radius: 16px; /* Match border-radius */
+}
+
+/* Scrollbar thumb */
+.modal-content::-webkit-scrollbar-thumb {
+    background-color: #FFFFFF; /* Thumb color */
+    border-radius: 16px; /* Rounded corners */
+    border: 2px solid #2CC0C0; /* To create spacing around the thumb */
+}
+
+/* Scrollbar styles for Firefox */
+.modal-content {
+    scrollbar-width: thin; /* Set scrollbar width */
+    scrollbar-color: #FFFFFF #2CC0C0; /* Thumb color, Track color */
+}
+
+.model_icon {
+    color: white;
+    font-size: 28px;
+    position: absolute;
+    /* top: 1.6rem; */
+    cursor: pointer;
+    right: 10px;
+}
+
+.pop_head_phase {
+    position: sticky;
+    top: 0 !important;
+    background-color: #2CC0C0 !important;
+    padding: 10px 0;
+    z-index: 2;
+}
+
+.head_main_pop{
+    color: white;
+    font-weight: 700;
+    /* line-height: 72px; */
+    font-size: 42px;
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: #F25252;
+    text-shadow: 3px 3px 0px 0px #011C40;  
+}
+
+
+
+@media only screen and (max-width:700px){
+    .head_main_pop{
+        color: white;
+        font-weight: 700;
+        /* line-height: 72px; */
+        font-size: 20px;
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color: #F25252;
+        text-shadow: 3px 3px 0px 0px #011C40;  
+    }
+}
